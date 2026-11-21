@@ -2,7 +2,19 @@
 
 Based in Antalya, Türkiye, with a background in econometrics. I work as a
 court clerk and build Python and SQL tools for data analysis and document
-processing.
+processing. I build most of them by directing AI coding agents and checking
+their work.
+
+### [agent-bridge-mcp](https://github.com/parttimegod/agent-bridge-mcp)
+
+An MCP server that lets one coding agent hand work to Codex CLI, Claude
+Code, Antigravity and local models. It allows one writer per folder, ends
+the process tree of a timed-out worker and reads each provider's quota
+before it sends work there.
+
+AI agents wrote the code under my direction. The field report covers the
+first three days of use: 172 delegated runs, 88% finished, and what the
+failures taught me.
 
 ### [evds-mcp](https://github.com/parttimegod/evds-mcp)
 
@@ -14,7 +26,7 @@ The optional PostgreSQL store keeps observation values and fetch records
 together. Its tests cover repeated imports, missing periods and rollback
 when part of a batch fails.
 
-### [saas-revenue-warehouse](projects/saas-revenue-warehouse)
+### [saas-revenue-warehouse](https://github.com/parttimegod/saas-revenue-warehouse)
 
 Subscription revenue analysis in PostgreSQL and dbt. It separates new
 customers, returns, upgrades, downgrades and cancellations, then builds
@@ -33,4 +45,5 @@ local, and the output is checked again for remaining identifiers.
 
 The README includes the evaluation dataset and its limitations.
 
-Open to remote data, analytics engineering and Python backend roles.
+Open to remote roles in AI engineering (agent workflows, internal tools),
+data and analytics engineering.
